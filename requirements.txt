@@ -1,0 +1,7 @@
+google-api-python-client
+python-dotenv
+anthropic
+markdown
+ebooklib
+requests
+streamlit
